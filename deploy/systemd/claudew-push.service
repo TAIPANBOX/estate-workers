@@ -35,6 +35,6 @@ RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
 ReadWritePaths=/var/lib/claudew-gh
 ReadOnlyPaths=/var/lib/claudew/runs /etc/claudew
 IPAddressDeny=10.0.0.0/8 172.16.0.0/12 192.168.0.0/16 100.64.0.0/10 169.254.0.0/16 fc00::/7 fe80::/10
-IPAddressAllow=192.168.1.1/32 localhost
+IPAddressAllow=10.40.20.1/32 localhost
 MemoryMax=1G
 Nice=10

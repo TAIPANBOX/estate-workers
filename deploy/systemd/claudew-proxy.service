@@ -36,7 +36,7 @@ ReadOnlyPaths=/etc/claudew
 # DNS to the router; no loopback, house network, tailnet or link-local.
 # The proxy refuses any name that resolves there, and nftables drops it too.
 IPAddressDeny=10.0.0.0/8 127.0.0.0/8 172.16.0.0/12 192.168.0.0/16 100.64.0.0/10 169.254.0.0/16 ::1/128 fc00::/7 fe80::/10
-IPAddressAllow=192.168.1.1/32
+IPAddressAllow=10.40.20.1/32
 
 MemoryMax=256M
 TasksMax=128

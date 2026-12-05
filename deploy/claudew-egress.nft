@@ -10,8 +10,9 @@
 # socket, so on the host it sends nothing. claudew-gh (the push service)
 # and claudew-proxy reach the router for DNS and the internet over HTTPS.
 
-# The router, the host's DNS server.
-define dns = 192.168.1.1
+# The host's DNS server: the router that leases its address (forge sits behind
+# the lab router since 2026-12-05, on 10.40.20.10).
+define dns = 10.40.20.1
 
 # Create the table if it is missing, then delete it, so loading this file
 # replaces the table in one transaction.
